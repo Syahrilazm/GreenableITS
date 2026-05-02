@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360">
+  <defs>
+    <linearGradient id="w" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="58" width="704" height="244" rx="38" fill="#ecfeff" opacity=".95"/>
+  <g fill="#fff" stroke="#0f766e" stroke-width="5">
+    <rect x="70" y="118" width="110" height="118" rx="24"/>
+    <rect x="212" y="118" width="110" height="118" rx="24"/>
+    <rect x="354" y="118" width="110" height="118" rx="24"/>
+    <rect x="496" y="118" width="110" height="118" rx="24"/>
+  </g>
+  <g fill="url(#w)">
+    <circle cx="125" cy="154" r="20"/>
+    <path d="M252 164h30v14h-30zM252 188h30v14h-30z"/>
+    <path d="M397 205c34-20 36-54 0-78-35 25-35 58 0 78z"/>
+    <path d="M535 148h32v60h-32z"/>
+  </g>
+  <g fill="#064e3b" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle">
+    <text x="125" y="265">Screening</text>
+    <text x="267" y="265">Equalisasi</text>
+    <text x="409" y="265">Biologis</text>
+    <text x="551" y="265">Filtrasi</text>
+    <text x="672" y="265">Outlet</text>
+  </g>
+  <g stroke="#0f766e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M180 178h30"/>
+    <path d="M322 178h30"/>
+    <path d="M464 178h30"/>
+    <path d="M606 178h52"/>
+  </g>
+  <path d="M654 152l42 26-42 26v-52Z" fill="#0f766e"/>
+  <path d="M42 86c92 42 175 48 262 18 96-34 178-30 276 8 55 21 100 24 139 8" fill="none" stroke="#06b6d4" stroke-width="10" stroke-linecap="round" opacity=".35"/>
+</svg>
